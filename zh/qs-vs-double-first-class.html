@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ORIGIN daily feature 2026-12-01 -->
+<title>拿 QS 榜单挑中国大学，会漏掉一半双一流 · ORIGIN</title>
+<meta name="description" content="2026QS收录中国内地72所高校，第二轮双一流是147所331个学科。两张名单不是一回事，先看学科再看排名。">
+<style>
+  :root{--navy:#0a1f44;--navy-deep:#06152c;--navy-soft:#12346b;--gold:#c9a24b;--gold-light:#e3c785;
+    --ink:#16263a;--paper:#faf8f3;--line:#e6ddca;--muted:#5b6b80;--soft:#f1ead9;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--paper);color:var(--ink);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px 64px;}
+  header{background:linear-gradient(135deg,var(--navy-deep) 0%,var(--navy) 55%,var(--navy-soft) 100%);
+    color:#fff;padding:50px 26px 42px;text-align:center;border-bottom:4px solid var(--gold);}
+  header .kicker{display:inline-block;letter-spacing:.24em;font-size:11.5px;color:var(--gold-light);
+    text-transform:uppercase;margin-bottom:16px;border:1px solid rgba(227,199,133,.4);
+    padding:6px 14px;border-radius:999px;font-weight:600;}
+  header h1{font-size:27px;font-weight:700;line-height:1.34;color:#fff;max-width:760px;margin:0 auto 12px;}
+  header .zh-title{font-size:18px;color:var(--gold-light);font-weight:500;max-width:720px;margin:0 auto 10px;}
+  header .sub{font-size:15px;color:#c8d4e2;max-width:720px;margin:0 auto;}
+  figure{margin:0;}
+  img.hero{display:block;width:100%;height:auto;}
+  figcaption.hero-cap{font-size:12.5px;color:#7a6f57;background:var(--soft);padding:10px 16px;
+    border-left:3px solid var(--gold);line-height:1.7;}
+  .body{padding-top:18px;}
+  .qbox{margin:26px 0 24px;padding:18px 20px;background:#f7f9fc;border-left:4px solid var(--gold);border-radius:6px;}
+  .qbox p{font-size:16px;color:var(--navy);line-height:1.8;margin:0;font-weight:600;}
+  .statrow{display:flex;gap:10px;margin:0 0 26px;flex-wrap:wrap;}
+  .stat{flex:1 1 0;min-width:150px;background:#fbfcfe;border:1px solid #dfe6f0;border-radius:8px;
+    padding:14px 12px;text-align:center;}
+  .stat .num{font-size:20px;font-weight:800;color:#8a6d1f;line-height:1.25;}
+  .stat .lbl{font-size:12px;color:var(--muted);line-height:1.5;margin-top:6px;}
+  h2{font-size:19px;color:var(--navy);font-weight:800;line-height:1.42;margin:36px 0 4px;
+    padding-bottom:8px;border-bottom:2px solid var(--gold);}
+  h2 .zh-h{display:block;font-size:14px;color:var(--muted);font-weight:600;margin-top:6px;}
+  h3{font-size:16px;color:var(--navy);font-weight:800;margin:28px 0 10px;}
+  p{font-size:16px;color:#25384c;line-height:1.9;margin:0 0 16px;}
+  figure.inline-photo{margin:26px 0 28px;}
+  figure.inline-photo img{display:block;width:100%;height:auto;border-radius:6px;}
+  figure.inline-photo figcaption{font-size:12px;color:#7a6f57;background:var(--soft);padding:9px 14px;
+    border-left:3px solid var(--gold);line-height:1.7;}
+  figure.inline-photo .credit{display:block;font-size:11.5px;color:#8a94a3;margin-top:4px;}
+  ul.tight{margin:0 0 20px;padding:0;list-style:none;}
+  ul.tight li{font-size:15.5px;color:#25384c;line-height:1.85;margin:0 0 12px;padding-left:18px;
+    text-indent:-18px;}
+  ul.tight li::before{content:"· ";color:var(--gold);font-weight:800;}
+  .note{margin:24px 0;padding:16px 18px;background:#f7f9fc;border:1px solid #dfe6f0;border-radius:8px;}
+  .note h4{font-size:14.5px;color:var(--navy);font-weight:800;margin:0 0 10px;}
+  .note p{font-size:14px;color:#4a5a70;line-height:1.85;margin:0 0 10px;}
+  .note p:last-child{margin-bottom:0;}
+  p.en{font-size:15px;color:var(--navy);line-height:1.8;margin:0 0 8px;padding-left:14px;
+    border-left:3px solid var(--gold);}
+  .disclaimer{margin:36px 0 0;padding:18px 20px;background:#fff8e8;border:1px solid #e8d9b0;
+    border-left:4px solid var(--gold);border-radius:8px;}
+  .disclaimer h4{font-size:14px;color:var(--navy);font-weight:800;margin:0 0 12px;}
+  .disclaimer p{font-size:12.5px;color:#5c4a2a;line-height:1.85;margin:0 0 9px;}
+  .brand{margin:30px 0 24px;padding:18px 20px;background:#f7f9fc;border:1px solid var(--gold);border-radius:8px;}
+  .brand h3{margin:0 0 12px;}
+  .brand p{font-size:14px;color:#33414f;line-height:1.8;margin:0 0 10px;}
+  .brand .contact{font-size:13.5px;color:#a8842f;font-weight:700;margin-top:12px;padding-top:12px;
+    border-top:1px solid #dfe6f0;}
+  .sources{margin:28px 0 20px;padding:16px 18px;background:#f7f9fc;border:1px solid #dfe6f0;border-radius:8px;}
+  .sources h3{margin:0 0 12px;font-size:15px;padding-bottom:8px;border-bottom:1px solid #dfe6f0;}
+  .sources ol{margin:0 0 10px;padding-left:20px;}
+  .sources li{font-size:12.5px;color:var(--muted);line-height:1.8;margin:0 0 9px;}
+  .sources a{color:#12346b;word-break:break-all;}
+  .sources p.note{font-size:12px;color:#8a97a6;font-style:italic;background:none;border:0;padding:0;margin:10px 0 0;}
+  @media(max-width:640px){header h1{font-size:22px;}header .zh-title{font-size:16px;}
+    .stat{min-width:110px;}.wrap{padding:0 16px 48px;}}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">院校与城市 · 两张名单，两个答案</div>
+  <h1>Two Lists, Two Answers: Why QS and Double First-Class Disagree</h1>
+  <p class="zh-title">拿 QS 榜单挑中国大学，会漏掉一半双一流</p>
+  <p class="sub">2026 QS 只收录 72 所中国内地高校，第二轮「双一流」是 147 所、331 个建设学科。两张名单覆盖的不是同一批学校——看错一张，四年白挑。</p>
+</header>
+<figure>
+  <img class="hero" src="zh/qs-dfc-1.jpg" alt="南京大学仙林校区敬文图书馆前广场。南京大学 2026 QS 排名全球第 103 位，同时是第二轮「双一流」建设高校。">
+  <figcaption class="hero-cap">南京大学仙林校区敬文图书馆前广场。南京大学 2026 QS 排名全球第 103 位，同时是第二轮「双一流」建设高校。<br><span style="display:block;font-size:11.5px;color:#8a94a3;margin-top:4px;">Photo: Logicofscience / Wikimedia Commons / <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+<div class="wrap">
+<div class="body">
+  <div class="qbox"><p>排名是给学校做广告用的，学科名单是给学科发钱用的。你要读的是某一个专业，不是一枚校徽。所以顺序必须是：先看学科名单，再看排名。反了，四年白挑。</p></div>
+  <div class="statrow">
+    <div class="stat"><div class="num">147 所</div><div class="lbl">第二轮「双一流」建设高校总数，对应 331 个建设学科</div></div>
+    <div class="stat"><div class="num">72 所</div><div class="lbl">2026 QS 世界大学排名收录的中国内地高校数</div></div>
+    <div class="stat"><div class="num">59 / 180 / 92</div><div class="lbl">建设学科中基础学科、工程类、哲社类的数量</div></div>
+  </div>
+  <h2>147 和 72，这两个数一减就出问题<span class="zh-h">Two lists, two different pools</span></h2>
+  <p>2022 年 2 月 14 日，教育部、财政部、国家发展改革委公布第二轮「双一流」建设高校及建设学科名单，文号教研函〔2022〕1 号。三个数你得记住：建设高校 147 所，建设学科 331 个，其中基础学科 59 个、工程类 180 个、哲学社会科学 92 个。</p>
+  <p>2025 年 6 月 19 日，QS 发布 2026 世界大学排名，收录 106 个国家和地区 1500 多所高校。中国内地 72 所上榜，33 所进前 500，5 所进前 100：北京大学第 14、清华大学第 17、复旦大学第 30、上海交通大学第 47、浙江大学第 49。</p>
+  <p>147 减 72，等于 75。至少 75 所双一流高校，你在 QS 榜上找不到名次。这不是它们差，是 QS 没排——它收录的是自己认为有国际可比性的那一批。你拿一张 72 所的名单去筛 147 所的池子，筛掉的不是差学校，是没上榜的学校。</p>
+  <figure class="inline-photo">
+    <img src="zh/qs-dfc-2.jpg" alt="中国药科大学校门（南京）。该校中药学学科列入第二轮「双一流」建设学科名单；江苏共有 16 所高校入选。">
+    <figcaption>中国药科大学校门（南京）。该校中药学学科列入第二轮「双一流」建设学科名单；江苏共有 16 所高校入选。<span class="credit">Photo: FukaiNashi / Wikimedia Commons / <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+  </figure>
+  <h2>排名排的是学校，不是你要读的那个专业<span class="zh-h">Nine indicators, one number, zero majors</span></h2>
+  <p>QS 的九项指标是：学术声誉、雇主声誉、师生比、师均引用、国际教师比例、国际学生比例、国际研究网络、就业成果、可持续性。九项全是全校口径，没有一项问「这个专业教得好不好」。</p>
+  <p>一所学校开几十上百个专业，进建设名单的可能只有一两个，这一两个在综合名次里几乎看不见。举两个江苏的例子：中国药科大学，中药学进名单；南京邮电大学，电子科学与技术进名单。两所都在江苏 16 所双一流里，校名在综合榜上不显眼。你要读中药学、读通信电子，这两所的对口程度，可能高过某所综合排名前 200 的学校。</p>
+  <p>反过来也成立。排名靠前不等于每个专业都强，一所学校的国际学生项目可能只开五个专业，你想读的那个根本不在里面。招简上写「百余专业可选」，你得翻到附件看那五个是哪五个。</p>
+  <h2>2022 年之后，「双一流」这个词已经改意思了<span class="zh-h">No more tier labels</span></h2>
+  <p>第二轮名单最大的变化，是不再区分「一流大学建设高校」和「一流学科建设高校」。教育部当时的表述很直接：双一流重点在建设、以学科为基础，不是人为划定身份、层次，派发「帽子」。</p>
+  <p>这句话对选校的意思是：从此没有「这所学校是双一流大学」这种说法，只有「这所学校的这个学科在建设名单里」。家长问顾问「这学校是不是双一流」，问法本身就已经过期了——该问的是「我孩子读的这个专业，在不在这所学校的建设学科里」。</p>
+  <p>名单也不是终身制。首轮有学科被公开警示，2023 年再评价，未通过就调出建设范围。所以名单要按当年版本看，别拿五年前的一张截图当依据。</p>
+  <h2>三步筛，一步都别跳<span class="zh-h">A three-step filter</span></h2>
+  <p>第一步，把专业名写死。别写「商科」「工科」这种大词，写到「会计学」「电气工程及其自动化」。第二步，拿这个专业名去 331 个建设学科里对照，看它在不在名单、挂在哪所学校。第三步，翻这所学校当年的国际学生招生简章，确认三件事：招不招、什么语言授课、学费和学制多少。</p>
+  <p>还有一步别省：教育部教育涉外监管信息网可以查学校资质与项目备案。顾问说的话可以打折，备案信息不能。</p>
+  <div class="note">
+    <h4>最容易踩的坑 · The pitfall</h4>
+    <p>把学校排名当专业排名用。同一所学校，A 专业全国前五，B 专业刚成立两年，在榜单上是同一个名次。</p>
+    <p>把「双一流」当录取难度指标。它跟录取难度没有直接关系，跟财政投入、学科资源有关系——有的双一流学科录取很松，有的非双一流专业挤破头。</p>
+    <p>拿「QS 前 100」当招生话术。中国内地只有 5 所进前 100，任何顾问说「我们合作的都是前 100」，先让他报校名，五个名字报不出来，后面的话就不用听了。</p>
+  </div>
+  <h3>这个月就能做的几件事 · What to do this month</h3>
+  <ul class="tight">
+    <li>把目标专业名写到具体，去教育部 2022 年 2 月 14 日那份公告的附件里，331 个建设学科一所一所对。</li>
+    <li>同一专业找三所学校：一所排名靠前、一所双一流但榜单靠后、一所普通一本，把学费、授课语言、实习安排、近三年毕业去向列成一张表。三行一对比，答案自己会跳出来。</li>
+    <li>让孩子自己给这三所学校的目标院系发一封英文邮件，问课程表和每学期开什么专业课。回不回、几天回、回了什么，比排名更能说明这所学校的国际学生服务做不做实事。</li>
+  </ul>
+  <h3>English abstract</h3>
+  <p class="en">Two official lists describe Chinese universities, and they do not overlap as much as families assume. The second round of the Double First-Class scheme, published on 14 February 2022, covers 147 universities and 331 designated disciplines - 59 in basic sciences, 180 in engineering, 92 in the humanities and social sciences. The QS World University Rankings 2026, released on 19 June 2025, lists 72 mainland Chinese universities, five of them in the global top 100. Subtract one from the other and at least 75 Double First-Class universities carry no QS position at all. That is not a quality judgement; QS simply does not rank them. The practical consequence is that a family filtering by rank discards schools that hold the exact discipline the student wants. Since 2022 the scheme has also dropped the old division between first-class universities and first-class discipline universities, so the only meaningful question is whether the intended major sits inside a designated discipline - and whether the school admits international students to it at all.</p>
+  <div class="disclaimer">
+    <h4>免责声明 · Disclaimer</h4>
+    <p>本文语气借鉴张雪峰的表达风格，非本人撰写，未获其本人或关联方授权背书，文中观点由尚源教育科技（ORIGIN）自负。</p>
+    <p>文中政策条款与数字均引自公开官方文件、部门公告与主管部门公开口径并标注出处，但政策与校规每年调整，具体以官方当期公告为准。</p>
+    <p>本文不构成法律意见、签证建议或录取承诺；个案请咨询持牌专业人士与院校国际学生办公室。</p>
+    <p>第三方数据（教育部、国家留学基金管理委员会、国家移民管理局、QS Quacquarelli Symonds、各高校）版权归原机构，本文仅作引用与解读。</p>
+  </div>
+  <div class="brand">
+    <h3>关于尚源 · ORIGIN</h3>
+    <p>尚源（南京）教育科技有限公司从事来华留学招生与在校服务，出入境中介服务备案编号 32010426102012016，经营范围含招生政策解读、协助申请本科学位、汉语语言学习等服务。</p>
+    <p>我们不做「保录取」，只做三件事：把政策原文摊开给你看、把成本算到个位数、把材料时间表倒排到天。</p>
+    <div class="contact">ORIGIN (NANJING) Education Technology · www.originedu.net · mkt@originedu.net · +86 139 1391 7777</div>
+  </div>
+  <div class="sources">
+    <h3>来源出处 · Sources</h3>
+    <ol>
+      <li>教育部、财政部、国家发展改革委《关于公布第二轮"双一流"建设高校及建设学科名单的通知》（教研函〔2022〕1 号）及答记者问：<a href="https://www.moe.gov.cn/jyb_xwfb/s5147/202202/t20220215_599503.html">moe.gov.cn</a></li>
+      <li>QS Quacquarelli Symonds《2026 QS 世界大学排名》（2025-06-19 发布，中国内地 72 所上榜、5 所进前 100）：<a href="https://www.topuniversities.com/world-university-rankings">topuniversities.com</a></li>
+      <li>中国教育在线《2026 QS 世界大学排名：中国内地上榜高校名单》（72 所、33 所前 500、内地第 6—15 位名次）：<a href="https://www.edu.cn/ke_yan_yu_fa_zhan/gao_xiao_cheng_guo/ssgx/202506/t20250619_2675658.shtml">edu.cn</a></li>
+      <li>教育部官网（教育涉外监管信息网由教育部主办，院校资质与项目备案查询入口见其"涉外监管"栏目）：<a href="https://www.moe.gov.cn/">moe.gov.cn</a></li>
+      <li>人民日报《第二轮"双一流"定了！江苏共有 16 所高校入围》（逐校列明建设学科：南京邮电大学—电子科学与技术、中国药科大学—中药学）：<a href="https://www.peopleapp.com/rmharticle/30026418304">peopleapp.com</a></li>
+    </ol>
+    <p class="note">政策条款以官方当期公告为准；院校收费标准与材料清单以目标院校当年招生简章为准。</p>
+  </div>
+  <div class="sources">
+    <h3>图片出处 · Image credit</h3>
+    <ol>
+      <li>《Panorama Jingwen Library》（图注：南京大学仙林校区敬文图书馆前广场。南京大学 2026 QS 排名全球第 103 位，同时是第二轮「双一流」建设高校。）— 作者：Logicofscience；许可：<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>；原始页面：<a href="https://commons.wikimedia.org/wiki/File:Panorama_Jingwen_Library.jpg">https://commons.wikimedia.org/wiki/File:Panorama_Jingwen_Library.jpg</a></li>
+      <li>《Gate of China Pharmaceutical University》（图注：中国药科大学校门（南京）。该校中药学学科列入第二轮「双一流」建设学科名单；江苏共有 16 所高校入选。）— 作者：FukaiNashi；许可：<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>；原始页面：<a href="https://commons.wikimedia.org/wiki/File:Gate_of_China_Pharmaceutical_University.jpg">https://commons.wikimedia.org/wiki/File:Gate_of_China_Pharmaceutical_University.jpg</a></li>
+    </ol>
+    <p class="note">全部配图为 Wikimedia Commons 开放授权作品（CC0 / Public domain / CC BY / CC BY-SA），按原许可使用并署名；本刊未对画面内容作合成或改写，仅作等比裁切。</p>
+  </div>
+</div>
+</div>
+</body>
+</html>
